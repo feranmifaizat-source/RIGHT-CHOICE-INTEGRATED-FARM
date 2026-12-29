@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Projects | Right Choice Integrated Farm</title>
+
+    <meta name="description"
+        content="Explore the agricultural project areas of Right Choice Integrated Farm, including crop production, livestock, fishery, apiculture and sustainable agriculture.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* PROJECT PAGE */
+
+        .projects-hero {
+            min-height: 430px;
+            background:
+                linear-gradient(rgba(7, 42, 23, 0.78), rgba(7, 42, 23, 0.78)),
+                url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85");
+
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 100px 20px;
+        }
+
+        .projects-hero-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .projects-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(38px, 6vw, 65px);
+            margin-bottom: 20px;
+        }
+
+        .projects-hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: auto;
+            color: #f1f1f1;
+        }
+
+        .breadcrumb {
+            padding: 18px 7%;
+            background: #f7f7f2;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            color: #777;
+            margin: 0 8px;
+        }
+
+        .projects-intro {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            padding: 85px 20px 50px;
+        }
+
+        .projects-intro h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            font-size: clamp(30px, 4vw, 42px);
+            margin-bottom: 18px;
+        }
+
+        .projects-intro p {
+            color: #666;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .projects-section {
+            padding: 30px 7% 90px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+            transition: 0.4s ease;
+            border: 1px solid #eeeeee;
+        }
+
+        .project-card:hover {
+            transform: translateY(-9px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .project-image {
+            height: 240px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.08);
+        }
+
+        .project-number {
+            position: absolute;
+            top: 18px;
+            left: 18px;
+            background: var(--burgundy);
+            color: white;
+            padding: 8px 13px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .project-content {
+            padding: 27px;
+        }
+
+        .project-content .icon {
+            width: 48px;
+            height: 48px;
+            background: var(--primary-light);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 20px;
+            margin-bottom: 18px;
+        }
+
+        .project-content h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            font-size: 22px;
+            margin-bottom: 13px;
+        }
+
+        .project-content p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .project-link {
+            color: var(--burgundy);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .project-link i {
+            margin-left: 6px;
+            transition: 0.3s;
+        }
+
+        .project-link:hover i {
+            margin-left: 12px;
+        }
+
+        /* PROJECT APPROACH */
+
+        .project-approach {
+            background: var(--primary-dark);
+            padding: 85px 7%;
+            color: white;
+        }
+
+        .approach-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 50px;
+        }
+
+        .approach-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 42px);
+            margin-bottom: 15px;
+        }
+
+        .approach-heading p {
+            color: #d7e4da;
+            line-height: 1.8;
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .approach-card {
+            text-align: center;
+            padding: 30px 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .approach-card:hover {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-5px);
+        }
+
+        .approach-card i {
+            font-size: 35px;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .approach-card h3 {
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .approach-card p {
+            font-size: 14px;
+            color: #d7e4da;
+            line-height: 1.8;
+        }
+
+        /* INVESTMENT CTA */
+
+        .projects-cta {
+            padding: 90px 20px;
+            text-align: center;
+            background: #f7f5ef;
+        }
+
+        .projects-cta-content {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .projects-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 43px);
+            color: var(--primary-dark);
+            margin-bottom: 18px;
+        }
+
+        .projects-cta p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .projects-cta .btn {
+            display: inline-block;
+            background: var(--burgundy);
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .projects-cta .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1000px) {
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .approach-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .projects-hero {
+                min-height: 350px;
+                padding: 75px 20px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-intro {
+                padding: 60px 20px 35px;
+            }
+
+            .projects-section {
+                padding: 20px 5% 60px;
+            }
+
+            .project-image {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>Growing Agriculture, Transforming Lives.</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <img src="assets/logos/rcif-logo.webp"
+                    alt="Right Choice Integrated Farm Logo">
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="services.html">Our Services</a>
+
+                <a href="projects.html" class="active">Projects</a>
+
+                <a href="investment.html">Investment</a>
+
+                <a href="divisions.html">Our Divisions</a>
+
+                <a href="contact.html" class="nav-btn">Contact Us</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="projects-hero">
+
+        <div class="projects-hero-content">
+
+            <h1>Our Projects</h1>
+
+            <p>
+                Exploring opportunities in agriculture through sustainable
+                farming, innovative agricultural practices and value chain
+                development.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+
+        <a href="index.html">Home</a>
+
+        <span>/</span>
+
+        Projects
+
+    </div>
+
+
+    <!-- INTRODUCTION -->
+    <section class="projects-intro">
+
+        <h2>Building Opportunities Through Agriculture</h2>
+
+        <p>
+            At Right Choice Integrated Farm, we recognise agriculture as a
+            powerful driver of economic growth, food security and community
+            development. Our project areas focus on creating opportunities
+            across different agricultural sectors while promoting sustainable
+            production, responsible resource management and agricultural
+            innovation.
+        </p>
+
+    </section>
+
+
+    <!-- PROJECT CARDS -->
+    <section class="projects-section">
+
+        <div class="projects-grid">
+
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"
+                        alt="Crop production">
+
+                    <span class="project-number">01</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+
+                    <h3>Crop Production</h3>
+
+                    <p>
+                        Development of crop production activities focused on
+                        food supply, improved farming practices and
+                        sustainable agricultural productivity.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=85"
+                        alt="Organic farming">
+
+                    <span class="project-number">02</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+
+                    <h3>Organic Farming</h3>
+
+                    <p>
+                        Promoting environmentally responsible farming
+                        approaches, soil health, organic inputs and
+                        sustainable crop management.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=85"
+                        alt="Livestock farming">
+
+                    <span class="project-number">03</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-cow"></i>
+                    </div>
+
+                    <h3>Livestock Development</h3>
+
+                    <p>
+                        Agricultural project development involving cattle,
+                        sheep and goat rearing, with attention to animal
+                        management and responsible production.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
+                        alt="Fishery and aquaculture">
+
+                    <span class="project-number">04</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+
+                    <h3>Fishery & Aquaculture</h3>
+
+                    <p>
+                        Exploring fish production and aquaculture opportunities
+                        to support food availability, agricultural enterprise
+                        and value chain development.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 5 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=900&q=85"
+                        alt="Beekeeping">
+
+                    <span class="project-number">05</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+
+                    <h3>Bee Rearing & Apiculture</h3>
+
+                    <p>
+                        Developing opportunities in beekeeping, honey
+                        production and other bee-related agricultural
+                        activities.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 6 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=85"
+                        alt="Citrus tree farming">
+
+                    <span class="project-number">06</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+
+                    <h3>Citrus & Tree Cropping</h3>
+
+                    <p>
+                        Promoting citrus budding, orchard establishment,
+                        tree cropping and improved management of perennial
+                        agricultural crops.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 7 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"
+                        alt="Agricultural land development">
+
+                    <span class="project-number">07</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-tractor"></i>
+                    </div>
+
+                    <h3>Farm Establishment</h3>
+
+                    <p>
+                        Supporting agricultural land preparation, farm
+                        establishment planning and the development of
+                        productive farming spaces.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 8 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=900&q=85"
+                        alt="Agricultural seedlings">
+
+                    <span class="project-number">08</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+
+                    <h3>Seedling Production</h3>
+
+                    <p>
+                        Development of seedling production and nursery
+                        activities to support crop establishment and
+                        agricultural expansion.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 9 -->
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <img src="https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=900&q=85"
+                        alt="Agricultural training">
+
+                    <span class="project-number">09</span>
+
+                </div>
+
+                <div class="project-content">
+
+                    <div class="icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+
+                    <h3>Agricultural Training</h3>
+
+                    <p>
+                        Supporting agricultural knowledge, practical
+                        training, farmer development and the sharing of
+                        improved farming techniques.
+                    </p>
+
+                    <a href="contact.html" class="project-link">
+                        Make an Enquiry <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR APPROACH -->
+    <section class="project-approach">
+
+        <div class="approach-heading">
+
+            <h2>Our Approach to Agricultural Development</h2>
+
+            <p>
+                We believe that successful agricultural projects require
+                proper planning, practical knowledge, responsible
+                implementation and continuous development.
+            </p>
+
+        </div>
+
+
+        <div class="approach-grid">
+
+            <div class="approach-card">
+
+                <i class="fas fa-comments"></i>
+
+                <h3>Consultation</h3>
+
+                <p>
+                    Understanding project goals, needs, resources and
+                    agricultural opportunities.
+                </p>
+
+            </div>
+
+
+            <div class="approach-card">
+
+                <i class="fas fa-clipboard-list"></i>
+
+                <h3>Planning</h3>
+
+                <p>
+                    Identifying suitable approaches, resources and
+                    implementation requirements.
+                </p>
+
+            </div>
+
+
+            <div class="approach-card">
+
+                <i class="fas fa-seedling"></i>
+
+                <h3>Implementation</h3>
+
+                <p>
+                    Applying appropriate agricultural practices
+                    according to project requirements.
+                </p>
+
+            </div>
+
+
+            <div class="approach-card">
+
+                <i class="fas fa-chart-line"></i>
+
+                <h3>Development</h3>
+
+                <p>
+                    Supporting improvement, responsible management
+                    and long-term project development.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="projects-cta">
+
+        <div class="projects-cta-content">
+
+            <h2>Have an Agricultural Project in Mind?</h2>
+
+            <p>
+                Whether you are interested in starting a farm, developing
+                an agricultural project or exploring a potential partnership,
+                Right Choice Integrated Farm welcomes enquiries from
+                individuals, businesses and organisations.
+            </p>
+
+            <a href="contact.html" class="btn">
+                Discuss Your Project
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-column">
+
+                <img src="assets/logos/rcif-logo.webp"
+                    alt="Right Choice Integrated Farm"
+                    class="footer-logo">
+
+                <p>
+                    Growing Agriculture, Transforming Lives.
+                    We are committed to agricultural development,
+                    sustainable farming and food security.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="services.html">Our Services</a>
+
+                <a href="projects.html">Projects</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Our Activities</h3>
+
+                <a href="services.html">Crop Production</a>
+
+                <a href="services.html">Livestock Farming</a>
+
+                <a href="services.html">Fishery</a>
+
+                <a href="services.html">Organic Farming</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Get In Touch</h3>
+
+                <p>Email address coming soon</p>
+
+                <p>Phone number coming soon</p>
+
+                <p>Nigeria</p>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="year"></span>
+                Right Choice Integrated Farm. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agricultural Investment | Right Choice Integrated Farm</title>
+
+    <meta name="description"
+        content="Explore agricultural investment and partnership opportunities with Right Choice Integrated Farm.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        /* INVESTMENT HERO */
+
+        .investment-hero {
+            min-height: 480px;
+
+            background:
+                linear-gradient(rgba(7, 42, 23, 0.82), rgba(7, 42, 23, 0.82)),
+                url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            align-items: center;
+            text-align: center;
+
+            padding: 100px 20px;
+            color: white;
+        }
+
+        .investment-hero-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .investment-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(38px, 6vw, 65px);
+            margin-bottom: 20px;
+        }
+
+        .investment-hero p {
+            font-size: 17px;
+            line-height: 1.9;
+            color: #eeeeee;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .hero-buttons {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-buttons a {
+            display: inline-block;
+            padding: 15px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background: var(--burgundy);
+            color: white;
+        }
+
+        .secondary-btn {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .hero-buttons a:hover {
+            transform: translateY(-4px);
+            background: var(--gold);
+            color: var(--primary-dark);
+        }
+
+
+        /* BREADCRUMB */
+
+        .breadcrumb {
+            padding: 18px 7%;
+            background: #f7f7f2;
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            margin: 0 8px;
+            color: #777;
+        }
+
+
+        /* INTRODUCTION */
+
+        .investment-intro {
+            max-width: 900px;
+            margin: auto;
+            padding: 85px 20px 60px;
+            text-align: center;
+        }
+
+        .investment-intro h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 43px);
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .investment-intro p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+
+        /* OPPORTUNITIES */
+
+        .opportunities-section {
+            padding: 30px 7% 90px;
+            background: #fafaf7;
+        }
+
+        .opportunities-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        .opportunities-heading h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            font-size: clamp(30px, 4vw, 42px);
+            margin-bottom: 15px;
+        }
+
+        .opportunities-heading p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .opportunities-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .opportunity-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            transition: 0.4s;
+            border: 1px solid #eeeeee;
+        }
+
+        .opportunity-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+
+        .opportunity-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .opportunity-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .opportunity-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .opportunity-content {
+            padding: 27px;
+        }
+
+        .opportunity-icon {
+            height: 50px;
+            width: 50px;
+            background: var(--primary-light);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 21px;
+            margin-bottom: 18px;
+        }
+
+        .opportunity-content h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            font-size: 22px;
+            margin-bottom: 13px;
+        }
+
+        .opportunity-content p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #666;
+        }
+
+
+        /* WHY AGRICULTURE */
+
+        .why-invest {
+            padding: 90px 7%;
+            background: var(--primary-dark);
+            color: white;
+        }
+
+        .why-invest-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .why-invest-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 43px);
+            margin-bottom: 20px;
+        }
+
+        .why-invest-content p {
+            color: #d7e4da;
+            line-height: 1.9;
+            margin-bottom: 18px;
+        }
+
+        .why-invest-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .why-list {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .why-list li {
+            margin-bottom: 17px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            line-height: 1.6;
+        }
+
+        .why-list i {
+            color: var(--gold);
+            margin-top: 4px;
+        }
+
+
+        /* PROCESS */
+
+        .investment-process {
+            padding: 90px 7%;
+            background: #f7f5ef;
+        }
+
+        .process-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 50px;
+        }
+
+        .process-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 42px);
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .process-heading p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .process-card {
+            background: white;
+            padding: 30px 22px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .process-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .process-number {
+            height: 55px;
+            width: 55px;
+            background: var(--burgundy);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 800;
+            margin: 0 auto 20px;
+        }
+
+        .process-card h3 {
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .process-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+
+        /* PARTNERSHIP */
+
+        .partnership-section {
+            padding: 85px 7%;
+            background: white;
+        }
+
+        .partnership-container {
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .partnership-container h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            font-size: clamp(30px, 4vw, 42px);
+            margin-bottom: 20px;
+        }
+
+        .partnership-container p {
+            color: #666;
+            line-height: 1.9;
+            max-width: 800px;
+            margin: auto;
+        }
+
+
+        /* INVESTMENT ENQUIRY */
+
+        .investment-enquiry {
+            padding: 90px 7%;
+            background: var(--primary-dark);
+        }
+
+        .enquiry-container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 45px;
+            border-radius: 12px;
+        }
+
+        .enquiry-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .enquiry-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .enquiry-heading p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .investment-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 9px;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #dddddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            grid-column: 1 / -1;
+            padding: 16px;
+            background: var(--burgundy);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .form-notice {
+            grid-column: 1 / -1;
+            font-size: 12px;
+            color: #777;
+            line-height: 1.7;
+        }
+
+
+        /* DISCLAIMER */
+
+        .investment-disclaimer {
+            max-width: 1000px;
+            margin: 30px auto 0;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 950px) {
+
+            .opportunities-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why-invest-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .investment-hero {
+                min-height: 400px;
+                padding: 75px 20px;
+            }
+
+            .opportunities-grid,
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .investment-form {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full,
+            .submit-btn,
+            .form-notice {
+                grid-column: auto;
+            }
+
+            .enquiry-container {
+                padding: 28px 20px;
+            }
+
+            .why-invest-image img {
+                height: 280px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        <p>Growing Agriculture, Transforming Lives.</p>
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+
+                <img src="assets/logos/rcif-logo.webp"
+                    alt="Right Choice Integrated Farm Logo">
+
+            </a>
+
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+
+            <nav class="nav-menu" id="nav-menu">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="services.html">Our Services</a>
+
+                <a href="projects.html">Projects</a>
+
+                <a href="investment.html" class="active">Investment</a>
+
+                <a href="divisions.html">Our Divisions</a>
+
+                <a href="contact.html" class="nav-btn">Contact Us</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="investment-hero">
+
+        <div class="investment-hero-content">
+
+            <h1>Invest in Agriculture. Explore Opportunities.</h1>
+
+            <p>
+                Discover agricultural project opportunities and partnerships
+                with Right Choice Integrated Farm. Together, we can explore
+                ways to support food production, agricultural enterprise
+                and sustainable development.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#opportunities" class="primary-btn">
+                    Explore Opportunities
+                </a>
+
+                <a href="#investment-form" class="secondary-btn">
+                    Make an Enquiry
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BREADCRUMB -->
+
+    <div class="breadcrumb">
+
+        <a href="index.html">Home</a>
+
+        <span>/</span>
+
+        Investment
+
+    </div>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="investment-intro">
+
+        <h2>Creating Opportunities Through Agricultural Investment</h2>
+
+        <p>
+            Agriculture presents opportunities across food production,
+            livestock development, aquaculture, tree cropping and
+            agricultural processing. Right Choice Integrated Farm seeks
+            to connect interested individuals, businesses and partners
+            with agricultural project development opportunities.
+
+            <br><br>
+
+            Our approach begins with understanding your interests,
+            assessing project requirements and discussing suitable
+            collaboration arrangements.
+        </p>
+
+    </section>
+
+
+    <!-- OPPORTUNITIES -->
+
+    <section class="opportunities-section" id="opportunities">
+
+        <div class="opportunities-heading">
+
+            <h2>Areas of Agricultural Investment Interest</h2>
+
+            <p>
+                Explore some of the agricultural sectors in which
+                project opportunities and partnerships may be considered.
+                Availability is subject to project assessment and
+                specific documentation.
+            </p>
+
+        </div>
+
+
+        <div class="opportunities-grid">
+
+
+            <!-- CROP PRODUCTION -->
+
+            <div class="opportunity-card">
+
+                <div class="opportunity-image">
+
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"
+                        alt="Crop production">
+
+                </div>
+
+                <div class="opportunity-content">
+
+                    <div class="opportunity-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+
+                    <h3>Crop Production</h3>
+
+                    <p>
+                        Opportunities involving crop cultivation,
+                        agricultural production planning and
+                        food supply development.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- LIVESTOCK -->
+
+            <div class="opportunity-card">
+
+                <div class="opportunity-image">
+
+                    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=900&q=85"
+                        alt="Livestock farming">
+
+                </div>
+
+                <div class="opportunity-content">
+
+                    <div class="opportunity-icon">
+                        <i class="fas fa-cow"></i>
+                    </div>
+
+                    <h3>Livestock Farming</h3>
+
+                    <p>
+                        Exploring cattle, sheep and goat production
+                        projects with appropriate animal management
+                        and production planning.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FISHERY -->
+
+            <div class="opportunity-card">
+
+                <div class="opportunity-image">
+
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
+                        alt="Aquaculture">
+
+                </div>
+
+                <div class="opportunity-content">
+
+                    <div class="opportunity-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+
+                    <h3>Fishery & Aquaculture</h3>
+
+                    <p>
+                        Exploring fish production, aquaculture
+                        development and related agricultural
+                        business opportunities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CITRUS -->
+
+            <div class="opportunity-card">
+
+                <div class="opportunity-image">
+
+                    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=85"
+                        alt="Tree cropping">
+
+                </div>
+
+                <div class="opportunity-content">
+
+                    <div class="opportunity-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+
+                    <h3>Citrus & Tree Cropping</h3>
+
+                    <p>
+                        Opportunities in citrus budding, orchard
+                        development and perennial crop production.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- BEEKEEPING -->
+
+            <div class="opportunity-card">
+
+                <div class="opportunity-image">
+
+                    <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=900&q=85"
+                        alt="Beekeeping">
+
+                </div>
+
+                <div class="opportunity-content">
+
+                    <div class="opportunity-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+
+                    <h3>Bee Rearing</h3>
+
+                    <p>
+                        Exploring beekeeping, honey production
+                        and related agricultural value chain
+                        opportunities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROCESSING -->
+
+            <div class="opportunity-card">
+
+                <div class="opportunity-image">
+
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=85"
+                        alt="Food processing">
+
+                </div>
+
+                <div class="opportunity-content">
+
+                    <div class="opportunity-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+
+                    <h3>Agro-processing</h3>
+
+                    <p>
+                        Exploring agricultural processing,
+                        product development and opportunities
+                        within the food value chain.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY AGRICULTURE -->
+
+    <section class="why-invest">
+
+        <div class="why-invest-container">
+
+            <div class="why-invest-content">
+
+                <h2>Why Explore Agricultural Opportunities?</h2>
+
+                <p>
+                    Agricultural development contributes to food
+                    availability, employment, enterprise development
+                    and economic activity.
+                </p>
+
+                <p>
+                    Different agricultural sectors offer different
+                    opportunities, requirements and risks. Every
+                    project should therefore be assessed based on
+                    its individual circumstances.
+                </p>
+
+
+                <ul class="why-list">
+
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+
+                        <span>
+                            Participation in food production and
+                            agricultural value chains.
+                        </span>
+                    </li>
+
+
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+
+                        <span>
+                            Opportunities to explore agricultural
+                            partnerships.
+                        </span>
+                    </li>
+
+
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+
+                        <span>
+                            Engagement with different agricultural
+                            production sectors.
+                        </span>
+                    </li>
+
+
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+
+                        <span>
+                            Potential contribution to food security
+                            and rural development.
+                        </span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="why-invest-image">
+
+                <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=1000&q=85"
+                    alt="Agricultural landscape">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INVESTMENT PROCESS -->
+
+    <section class="investment-process">
+
+        <div class="process-heading">
+
+            <h2>How the Enquiry Process Works</h2>
+
+            <p>
+                We encourage a transparent and structured approach
+                to discussing agricultural project opportunities.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <div class="process-card">
+
+                <div class="process-number">01</div>
+
+                <h3>Submit an Enquiry</h3>
+
+                <p>
+                    Tell us about your agricultural interests,
+                    project preferences and expectations.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">02</div>
+
+                <h3>Initial Discussion</h3>
+
+                <p>
+                    Discuss your interests and the relevant
+                    agricultural project areas with our team.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">03</div>
+
+                <h3>Project Assessment</h3>
+
+                <p>
+                    Review project requirements, documentation,
+                    financial considerations and potential risks.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">04</div>
+
+                <h3>Formal Agreement</h3>
+
+                <p>
+                    Where appropriate, proceed only after
+                    due diligence and the execution of
+                    suitable legal agreements.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- PARTNERSHIP -->
+
+    <section class="partnership-section">
+
+        <div class="partnership-container">
+
+            <h2>Partnership Beyond Borders</h2>
+
+            <p>
+                We welcome enquiries from Nigerians in the diaspora,
+                international agricultural stakeholders, businesses,
+                development organisations and individuals interested
+                in exploring agricultural collaboration in Nigeria.
+
+                <br><br>
+
+                All proposed arrangements will be considered based
+                on project feasibility, applicable laws, operational
+                capacity and mutually agreed terms.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENQUIRY FORM -->
+
+    <section class="investment-enquiry" id="investment-form">
+
+        <div class="enquiry-container">
+
+            <div class="enquiry-heading">
+
+                <h2>Investment Enquiry</h2>
+
+                <p>
+                    Interested in exploring an agricultural project
+                    with us? Complete the form below to express
+                    your interest.
+                </p>
+
+            </div>
+
+
+            <form class="investment-form" id="investmentForm">
+
+                <div class="form-group">
+
+                    <label for="fullname">Full Name *</label>
+
+                    <input type="text" id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email Address *</label>
+
+                    <input type="email" id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">Phone Number *</label>
+
+                    <input type="tel" id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="location">Country of Residence</label>
+
+                    <input type="text" id="location"
+                        name="location"
+                        placeholder="e.g. Nigeria, UK, Canada">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="interest">Area of Interest *</label>
+
+                    <select id="interest" name="interest" required>
+
+                        <option value="">Select an area</option>
+
+                        <option>Crop Production</option>
+
+                        <option>Livestock Farming</option>
+
+                        <option>Fishery & Aquaculture</option>
+
+                        <option>Citrus & Tree Cropping</option>
+
+                        <option>Bee Rearing</option>
+
+                        <option>Agro-processing</option>
+
+                        <option>General Agricultural Partnership</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="participation">Type of Enquiry</label>
+
+                    <select id="participation" name="participation">
+
+                        <option value="">Select an option</option>
+
+                        <option>Individual Enquiry</option>
+
+                        <option>Business Partnership</option>
+
+                        <option>Diaspora Enquiry</option>
+
+                        <option>Institutional Partnership</option>
+
+                        <option>Agricultural Consultancy</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group full">
+
+                    <label for="message">Tell Us About Your Interest</label>
+
+                    <textarea id="message" name="message"
+                        placeholder="Describe the agricultural project or partnership you are interested in."></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+
+                    Submit Investment Enquiry
+                    <i class="fas fa-arrow-right"></i>
+
+                </button>
+
+
+                <p class="form-notice">
+
+                    Submitting this form is an expression of interest
+                    only. It does not constitute an investment offer,
+                    acceptance of funds or a guarantee of returns.
+                    Project participation is subject to due diligence,
+                    project-specific documentation, legal agreements
+                    and applicable regulatory requirements.
+
+                </p>
+
+            </form>
+
+        </div>
+
+
+        <p class="investment-disclaimer">
+
+            Agricultural activities involve operational, market,
+            environmental, financial and other risks. Prospective
+            participants should independently assess each opportunity
+            and obtain appropriate professional advice before making
+            financial commitments.
+
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-column">
+
+                <img src="assets/logos/rcif-logo.webp"
+                    alt="Right Choice Integrated Farm"
+                    class="footer-logo">
+
+                <p>
+                    Growing Agriculture, Transforming Lives.
+                    Committed to sustainable agriculture,
+                    food security and rural development.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="services.html">Our Services</a>
+
+                <a href="projects.html">Projects</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="investment.html">Investment</a>
+
+                <a href="divisions.html">Our Divisions</a>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Get In Touch</h3>
+
+                <p>Email address coming soon</p>
+
+                <p>Phone number coming soon</p>
+
+                <p>Nigeria</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="year"></span>
+                Right Choice Integrated Farm. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

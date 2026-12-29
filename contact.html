@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Right Choice Integrated Farm</title>
+
+    <meta name="description" content="Contact Right Choice Integrated Farm for agricultural consultancy, farm project development, partnerships and investment enquiries.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* CONTACT PAGE */
+
+        .contact-hero {
+            min-height: 390px;
+            background:
+                linear-gradient(rgba(7, 39, 22, .82), rgba(7, 39, 22, .82)),
+                url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .contact-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .contact-hero p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: #eeeeee;
+        }
+
+        .breadcrumb {
+            padding: 18px 0;
+            background: var(--cream);
+            font-size: 14px;
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .breadcrumb span {
+            color: var(--burgundy);
+        }
+
+        .contact-section {
+            padding: 90px 0;
+        }
+
+        .contact-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 55px;
+        }
+
+        .contact-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+        }
+
+        .contact-heading p {
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 35px;
+            align-items: stretch;
+        }
+
+        .contact-info {
+            background: var(--primary-dark);
+            padding: 40px 32px;
+            border-radius: 12px;
+            color: white;
+        }
+
+        .contact-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info > p {
+            color: #d5e4d9;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 17px;
+            margin-bottom: 30px;
+        }
+
+        .contact-item .icon {
+            width: 45px;
+            height: 45px;
+            min-width: 45px;
+            border-radius: 50%;
+            background: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-dark);
+        }
+
+        .contact-item h4 {
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .contact-item p {
+            color: #d5e4d9;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .contact-socials {
+            display: flex;
+            gap: 12px;
+            margin-top: 35px;
+        }
+
+        .contact-socials a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.12);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .contact-socials a:hover {
+            background: var(--gold);
+            color: var(--primary-dark);
+        }
+
+        .contact-form-box {
+            background: white;
+            padding: 40px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form-box h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .contact-form-box > p {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 9px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            outline: none;
+            font-family: inherit;
+            font-size: 14px;
+            background: #fff;
+            transition: .3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(21,91,50,.08);
+        }
+
+        .form-group textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+        .contact-submit {
+            border: none;
+            background: var(--primary);
+            color: white;
+            padding: 15px 28px;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .contact-submit:hover {
+            background: var(--burgundy);
+            transform: translateY(-2px);
+        }
+
+        .form-notice {
+            font-size: 12px;
+            color: #777;
+            margin-top: 15px;
+            line-height: 1.6;
+        }
+
+        .contact-bottom {
+            padding: 75px 0;
+            background: var(--cream);
+        }
+
+        .contact-bottom-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .contact-bottom-card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .contact-bottom-card i {
+            font-size: 30px;
+            color: var(--primary);
+            margin-bottom: 18px;
+        }
+
+        .contact-bottom-card h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .contact-bottom-card p {
+            color: var(--text);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .map-placeholder {
+            margin-top: 35px;
+            min-height: 220px;
+            background: #e7eee8;
+            border: 1px dashed #8aa592;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            color: var(--primary-dark);
+        }
+
+        .map-placeholder i {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .map-placeholder p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        @media(max-width: 900px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-bottom-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(max-width: 600px) {
+            .contact-hero h1 {
+                font-size: 38px;
+            }
+
+            .contact-section {
+                padding: 60px 0;
+            }
+
+            .contact-heading h2 {
+                font-size: 30px;
+            }
+
+            .contact-form-box {
+                padding: 25px 18px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-bottom-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                padding: 30px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        Growing Agriculture, Transforming Lives.
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <img src="assets/logos/rcif-logo.webp" alt="RCIF Logo">
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="services.html">Services</a>
+
+                <a href="projects.html">Projects</a>
+
+                <a href="investment.html">Investment</a>
+
+                <a href="arc/index.html">ARC Food & Beverages</a>
+
+                <a href="contact.html" class="active nav-btn">Contact Us</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="contact-hero">
+
+        <div class="container">
+
+            <h1>Let's Grow Together</h1>
+
+            <p>
+                Have a question, a project idea or an interest in agricultural
+                partnerships? We would love to hear from you.
+                Connect with Right Choice Integrated Farm today.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BREADCRUMB -->
+
+    <div class="breadcrumb">
+
+        <div class="container">
+
+            <a href="index.html">Home</a>
+            &nbsp; / &nbsp;
+            <span>Contact Us</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section">
+
+        <div class="container">
+
+            <div class="contact-heading">
+
+                <h2>Get In Touch With Us</h2>
+
+                <p>
+                    Whether you are interested in our agricultural services,
+                    farm project development, investment opportunities,
+                    training or partnerships, our team welcomes your enquiry.
+                </p>
+
+            </div>
+
+
+            <div class="contact-layout">
+
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="contact-info">
+
+                    <h3>Contact Information</h3>
+
+                    <p>
+                        Reach out to us to discuss your agricultural needs
+                        and explore opportunities for collaboration.
+                    </p>
+
+
+                    <div class="contact-item">
+
+                        <div class="icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>Email address coming soon</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>Phone number coming soon</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <h4>Location</h4>
+                            <p>Nigeria</p>
+                            <p>Full business address to be added.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <h4>Enquiries</h4>
+                            <p>
+                                Send us your enquiry through the contact form.
+                                We will update this section with verified
+                                business hours.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-socials">
+
+                        <!-- Add verified social media links later -->
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CONTACT FORM -->
+
+                <div class="contact-form-box">
+
+                    <h3>Send Us a Message</h3>
+
+                    <p>
+                        Complete the form below and tell us how we can assist you.
+                    </p>
+
+
+                    <form id="contact-form">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="fullname">Full Name *</label>
+
+                                <input
+                                    type="text"
+                                    id="fullname"
+                                    name="fullname"
+                                    placeholder="Enter your full name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="email">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="phone">Phone Number</label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="country">Country</label>
+
+                                <input
+                                    type="text"
+                                    id="country"
+                                    name="country"
+                                    placeholder="Your country"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+                            <label for="subject">What is your enquiry about? *</label>
+
+                            <select id="subject" name="subject" required>
+
+                                <option value="">Select an enquiry category</option>
+
+                                <option value="Agricultural Consultancy">
+                                    Agricultural Consultancy
+                                </option>
+
+                                <option value="Crop Production">
+                                    Crop Production
+                                </option>
+
+                                <option value="Livestock Production">
+                                    Livestock Production
+                                </option>
+
+                                <option value="Fishery and Aquaculture">
+                                    Fishery and Aquaculture
+                                </option>
+
+                                <option value="Bee Rearing">
+                                    Bee Rearing
+                                </option>
+
+                                <option value="Farm Project Development">
+                                    Farm Project Development
+                                </option>
+
+                                <option value="Investment Opportunities">
+                                    Investment Opportunities
+                                </option>
+
+                                <option value="Agricultural Training">
+                                    Agricultural Training
+                                </option>
+
+                                <option value="Partnership">
+                                    Partnership
+                                </option>
+
+                                <option value="ARC Food and Beverages">
+                                    ARC Food & Beverages
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message *</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                placeholder="Tell us more about your enquiry..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+
+                        <button type="submit" class="contact-submit">
+
+                            Send Message
+                            &nbsp;
+                            <i class="fas fa-paper-plane"></i>
+
+                        </button>
+
+
+                        <p class="form-notice">
+                            This is currently a demonstration form.
+                            It is not yet connected to an email service or database,
+                            so messages will not be delivered.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ADDITIONAL CONTACT INFORMATION -->
+
+    <section class="contact-bottom">
+
+        <div class="container">
+
+            <div class="contact-heading">
+
+                <h2>How Can We Work Together?</h2>
+
+                <p>
+                    We welcome enquiries from individuals, farmers,
+                    agricultural entrepreneurs, organisations and
+                    potential local and international partners.
+                </p>
+
+            </div>
+
+
+            <div class="contact-bottom-grid">
+
+
+                <div class="contact-bottom-card">
+
+                    <i class="fas fa-seedling"></i>
+
+                    <h3>Agricultural Services</h3>
+
+                    <p>
+                        Contact us to discuss crop production, organic farming,
+                        livestock, fishery and other agricultural services.
+                    </p>
+
+                </div>
+
+
+
+                <div class="contact-bottom-card">
+
+                    <i class="fas fa-handshake"></i>
+
+                    <h3>Partnerships</h3>
+
+                    <p>
+                        Explore potential collaborations and opportunities
+                        to contribute to agricultural development.
+                    </p>
+
+                </div>
+
+
+
+                <div class="contact-bottom-card">
+
+                    <i class="fas fa-chart-line"></i>
+
+                    <h3>Investment Enquiries</h3>
+
+                    <p>
+                        Discuss agricultural project opportunities,
+                        investment interests and project development.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- LOCATION PLACEHOLDER -->
+
+            <div class="map-placeholder">
+
+                <i class="fas fa-map-marked-alt"></i>
+
+                <h3>Our Location</h3>
+
+                <p>
+                    Our official business address and interactive map
+                    will be displayed here once the location is confirmed.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+
+                <div class="footer-column">
+
+                    <img
+                        src="assets/logos/rcif-logo.webp"
+                        alt="Right Choice Integrated Farm Logo"
+                        class="footer-logo"
+                    >
+
+                    <p>
+                        Growing Agriculture, Transforming Lives.
+                        We are committed to agricultural development,
+                        sustainability and value creation.
+                    </p>
+
+                </div>
+
+
+
+                <div class="footer-column">
+
+                    <h3>Quick Links</h3>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="about.html">About Us</a>
+
+                    <a href="services.html">Our Services</a>
+
+                    <a href="projects.html">Projects</a>
+
+                    <a href="investment.html">Investment</a>
+
+                    <a href="contact.html">Contact Us</a>
+
+                </div>
+
+
+
+                <div class="footer-column">
+
+                    <h3>Our Services</h3>
+
+                    <a href="services.html">Crop Production</a>
+
+                    <a href="services.html">Organic Farming</a>
+
+                    <a href="services.html">Livestock Production</a>
+
+                    <a href="services.html">Fishery & Aquaculture</a>
+
+                    <a href="services.html">Agricultural Consultancy</a>
+
+                </div>
+
+
+
+                <div class="footer-column">
+
+                    <h3>Our Subsidiary</h3>
+
+                    <a href="arc/index.html">ARC Food & Beverages</a>
+
+                    <p>
+                        Explore our food and beverage business.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="year"></span>
+                    Right Choice Integrated Farm.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+
+    <script>
+        const contactForm = document.getElementById("contact-form");
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            alert(
+                "Thank you for your interest in Right Choice Integrated Farm. " +
+                "This demonstration form is not yet connected to a message delivery service."
+            );
+
+        });
+    </script>
+
+</body>
+</html>

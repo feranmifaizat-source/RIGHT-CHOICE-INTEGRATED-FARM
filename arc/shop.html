@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Products | ARC Food & Beverages</title>
+
+    <meta name="description" content="Explore the ARC Food & Beverages product catalogue.">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/arc.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        ARC Food & Beverages | Discover Our Product Collection
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo arc-logo">
+                <span class="arc-logo-text">ARC</span>
+                <span class="arc-logo-subtitle">FOOD & BEVERAGES</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+
+                <a href="index.html">Home</a>
+
+                <a href="shop.html" class="active">Our Products</a>
+
+                <a href="../about.html">About RCIF</a>
+
+                <a href="../contact.html">Contact</a>
+
+                <a href="cart.html" class="arc-cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    Cart
+                    <span id="cart-count">0</span>
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- SHOP HERO -->
+
+    <section class="shop-hero">
+
+        <div class="container">
+
+            <span>ARC FOOD & BEVERAGES</span>
+
+            <h1>Explore Our Product Collection</h1>
+
+            <p>
+                Discover our developing range of food, beverage
+                and agricultural value-added product categories.
+            </p>
+
+            <div class="shop-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-angle-right"></i>
+                <span>Our Products</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CATALOGUE NOTICE -->
+
+    <section class="catalogue-notice">
+
+        <div class="container">
+
+            <i class="fas fa-circle-info"></i>
+
+            <p>
+                <strong>Catalogue preview:</strong>
+                The items displayed below are sample listings for website
+                development. Actual products, availability and prices
+                will be confirmed before the shop goes live.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- SHOP SECTION -->
+
+    <section class="shop-section">
+
+        <div class="container">
+
+
+            <!-- SHOP HEADING -->
+
+            <div class="shop-heading">
+
+                <div>
+                    <span class="arc-section-tag">DISCOVER ARC</span>
+                    <h2>Our Product Catalogue</h2>
+                    <p>Browse our product development categories.</p>
+                </div>
+
+                <div class="shop-result-count">
+                    <span id="product-count">4</span> sample listings
+                </div>
+
+            </div>
+
+
+
+            <!-- SEARCH AND FILTER -->
+
+            <div class="shop-toolbar">
+
+                <div class="shop-search">
+
+                    <i class="fas fa-search"></i>
+
+                    <input
+                        type="search"
+                        id="product-search"
+                        placeholder="Search products..."
+                        aria-label="Search products"
+                    >
+
+                </div>
+
+
+                <div class="shop-sort">
+
+                    <select id="product-sort" aria-label="Sort products">
+
+                        <option value="default">Sort by: Default</option>
+
+                        <option value="name">Name: A to Z</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="shop-filters">
+
+                <button class="filter-btn active" data-category="all">
+                    All Products
+                </button>
+
+                <button class="filter-btn" data-category="fresh">
+                    Fresh Produce
+                </button>
+
+                <button class="filter-btn" data-category="beverages">
+                    Beverages
+                </button>
+
+                <button class="filter-btn" data-category="processed">
+                    Processed Foods
+                </button>
+
+                <button class="filter-btn" data-category="healthy">
+                    Healthy Food
+                </button>
+
+            </div>
+
+
+
+            <!-- PRODUCT GRID -->
+
+            <div class="shop-product-grid" id="product-grid">
+
+
+                <!-- PRODUCT 1 -->
+
+                <article
+                    class="shop-product-card"
+                    data-name="Fresh Produce Collection"
+                    data-category="fresh"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=85"
+                            alt="Fresh produce collection"
+                        >
+
+                        <span class="product-status">Sample listing</span>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span class="product-category">FRESH PRODUCE</span>
+
+                        <h3>Fresh Produce Collection</h3>
+
+                        <p>
+                            A sample listing for fresh agricultural
+                            produce and farm-sourced food products.
+                        </p>
+
+                        <div class="product-price">
+                            Price on request
+                        </div>
+
+                        <a href="../contact.html" class="product-button">
+                            Make an Enquiry
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PRODUCT 2 -->
+
+                <article
+                    class="shop-product-card"
+                    data-name="ARC Beverage Collection"
+                    data-category="beverages"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85"
+                            alt="Beverage collection"
+                        >
+
+                        <span class="product-status">Sample listing</span>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span class="product-category">BEVERAGES</span>
+
+                        <h3>ARC Beverage Collection</h3>
+
+                        <p>
+                            A sample listing representing the
+                            proposed beverage development category.
+                        </p>
+
+                        <div class="product-price">
+                            Price on request
+                        </div>
+
+                        <a href="../contact.html" class="product-button">
+                            Make an Enquiry
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PRODUCT 3 -->
+
+                <article
+                    class="shop-product-card"
+                    data-name="Processed Food Collection"
+                    data-category="processed"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=85"
+                            alt="Processed food products"
+                        >
+
+                        <span class="product-status">Sample listing</span>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span class="product-category">PROCESSED FOODS</span>
+
+                        <h3>Processed Food Collection</h3>
+
+                        <p>
+                            A sample listing for future food processing
+                            and agricultural value-added products.
+                        </p>
+
+                        <div class="product-price">
+                            Price on request
+                        </div>
+
+                        <a href="../contact.html" class="product-button">
+                            Make an Enquiry
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PRODUCT 4 -->
+
+                <article
+                    class="shop-product-card"
+                    data-name="Healthy Food Collection"
+                    data-category="healthy"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=85"
+                            alt="Healthy food collection"
+                        >
+
+                        <span class="product-status">Sample listing</span>
+
+                    </div>
+
+
+                    <div class="product-details">
+
+                        <span class="product-category">HEALTHY FOOD</span>
+
+                        <h3>Healthy Food Collection</h3>
+
+                        <p>
+                            A sample listing for proposed nutritious
+                            and convenient food product options.
+                        </p>
+
+                        <div class="product-price">
+                            Price on request
+                        </div>
+
+                        <a href="../contact.html" class="product-button">
+                            Make an Enquiry
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+
+            <!-- NO RESULTS -->
+
+            <div class="no-products" id="no-products" style="display:none;">
+
+                <i class="fas fa-box-open"></i>
+
+                <h3>No matching products found</h3>
+
+                <p>Try another search term or category.</p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- BUSINESS ENQUIRY -->
+
+    <section class="shop-enquiry">
+
+        <div class="container">
+
+            <div class="shop-enquiry-content">
+
+                <div>
+
+                    <span>BUSINESS ENQUIRIES</span>
+
+                    <h2>Interested in Our Products?</h2>
+
+                    <p>
+                        Contact ARC Food & Beverages for product
+                        information, supply discussions and potential
+                        business partnerships.
+                    </p>
+
+                </div>
+
+
+                <a href="../contact.html" class="arc-primary-btn">
+                    Contact Our Team
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+
+                <div class="footer-column">
+
+                    <div class="arc-footer-logo">
+                        <strong>ARC</strong>
+                        <span>FOOD & BEVERAGES</span>
+                    </div>
+
+                    <p>
+                        A subsidiary of Right Choice Integrated Farm,
+                        exploring food business development and
+                        agricultural value addition.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Explore</h3>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="shop.html">Our Products</a>
+
+                    <a href="cart.html">Shopping Cart</a>
+
+                    <a href="checkout.html">Checkout</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Company</h3>
+
+                    <a href="../about.html">About RCIF</a>
+
+                    <a href="../services.html">Our Services</a>
+
+                    <a href="../contact.html">Contact Us</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Parent Company</h3>
+
+                    <a href="../index.html">
+                        Right Choice Integrated Farm
+                    </a>
+
+                    <p>Growing Agriculture, Transforming Lives.</p>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="year"></span>
+                    ARC Food & Beverages. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/main.js"></script>
+
+    <script>
+
+        // SELECT ELEMENTS
+
+        const searchInput = document.getElementById("product-search");
+
+        const filterButtons = document.querySelectorAll(".filter-btn");
+
+        const productCards = Array.from(
+            document.querySelectorAll(".shop-product-card")
+        );
+
+        const productGrid = document.getElementById("product-grid");
+
+        const noProducts = document.getElementById("no-products");
+
+        const productCount = document.getElementById("product-count");
+
+        const sortSelect = document.getElementById("product-sort");
+
+
+        let selectedCategory = "all";
+
+
+        // FILTER PRODUCTS
+
+        function filterProducts() {
+
+            const searchValue = searchInput.value.toLowerCase().trim();
+
+            let visibleCount = 0;
+
+
+            productCards.forEach(card => {
+
+                const name = card.dataset.name.toLowerCase();
+
+                const category = card.dataset.category;
+
+                const matchesSearch = name.includes(searchValue);
+
+                const matchesCategory =
+                    selectedCategory === "all" ||
+                    category === selectedCategory;
+
+
+                if (matchesSearch && matchesCategory) {
+
+                    card.style.display = "block";
+
+                    visibleCount++;
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+
+            productCount.textContent = visibleCount;
+
+            noProducts.style.display =
+                visibleCount === 0 ? "block" : "none";
+
+        }
+
+
+        // SEARCH
+
+        searchInput.addEventListener("input", filterProducts);
+
+
+        // CATEGORY BUTTONS
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", function() {
+
+                filterButtons.forEach(btn => {
+                    btn.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+                selectedCategory = this.dataset.category;
+
+                filterProducts();
+
+            });
+
+        });
+
+
+        // SORT PRODUCTS
+
+        sortSelect.addEventListener("change", function() {
+
+            const sortedCards = [...productCards];
+
+            if (this.value === "name") {
+
+                sortedCards.sort((a, b) => {
+                    return a.dataset.name.localeCompare(b.dataset.name);
+                });
+
+            }
+
+            sortedCards.forEach(card => {
+                productGrid.appendChild(card);
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services | Right Choice Integrated Farm</title>
+
+    <meta name="description" content="Explore agricultural services offered by Right Choice Integrated Farm, including crop production, livestock, fishery, beekeeping, organic farming and consultancy.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+/* =====================================
+   SERVICES PAGE
+===================================== */
+
+.services-hero {
+    min-height: 430px;
+    background:
+    linear-gradient(rgba(5,35,18,.85),rgba(5,35,18,.75)),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85');
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.services-hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.services-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px,6vw,65px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.services-hero h1 span {
+    color: var(--gold);
+}
+
+.services-hero p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 15px;
+    color: rgba(255,255,255,.85);
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+    background: var(--cream);
+    padding: 18px 0;
+    font-size: 12px;
+}
+
+.breadcrumb a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* INTRODUCTION */
+
+.services-intro {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.services-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.services-intro h2 span {
+    color: var(--primary);
+}
+
+.services-intro p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* SERVICE CARDS */
+
+.service-page-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 28px;
+}
+
+.service-page-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.service-page-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.service-page-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.service-page-content {
+    padding: 27px;
+}
+
+.service-number {
+    display: inline-block;
+    color: var(--burgundy);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.service-page-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.service-page-content p {
+    font-size: 13px;
+    color: var(--text);
+    margin-bottom: 18px;
+}
+
+.service-page-content ul {
+    margin-bottom: 20px;
+}
+
+.service-page-content li {
+    font-size: 12px;
+    color: var(--text);
+    margin-bottom: 9px;
+}
+
+.service-page-content li i {
+    color: var(--primary);
+    margin-right: 8px;
+}
+
+.service-link {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* SPECIAL SERVICES */
+
+.special-section {
+    background: var(--cream);
+}
+
+.special-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.special-card {
+    background: white;
+    padding: 35px;
+    border-left: 4px solid var(--primary);
+    box-shadow: var(--shadow);
+}
+
+.special-card i {
+    font-size: 30px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.special-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.special-card p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* SERVICE PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.process-card {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.process-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto auto 20px;
+    font-size: 24px;
+}
+
+.process-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.process-card p {
+    font-size: 12px;
+    color: var(--text);
+}
+
+/* CTA */
+
+.services-cta {
+    background: var(--primary-dark);
+    color: white;
+    padding: 85px 0;
+    text-align: center;
+}
+
+.services-cta-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.services-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.services-cta p {
+    font-size: 14px;
+    color: rgba(255,255,255,.8);
+    margin-bottom: 30px;
+}
+
+/* RESPONSIVENESS */
+
+@media(max-width:900px) {
+
+    .service-page-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .services-hero {
+        min-height: 350px;
+    }
+
+    .services-hero p {
+        font-size: 13px;
+    }
+
+    .services-intro h2 {
+        font-size: 32px;
+    }
+
+    .service-page-grid,
+    .special-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;
+    }
+
+    .services-cta h2 {
+        font-size: 32px;
+    }
+
+    .service-page-card img {
+        height: 210px;
+    }
+
+}
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+
+<div class="announcement-bar">
+    Growing Agriculture, Transforming Lives.
+    <span>Welcome to Right Choice Integrated Farm.</span>
+</div>
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+
+            <img src="assets/logos/rcif-logo.webp" alt="RCIF Logo">
+
+            <div class="logo-text">
+                <h2>RIGHT CHOICE</h2>
+                <span>INTEGRATED FARM</span>
+            </div>
+
+        </a>
+
+        <nav class="nav-menu" id="nav-menu">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html" class="active">Our Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="investment.html">Invest With Us</a>
+            <a href="divisions.html">Our Businesses</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="investment.html" class="nav-btn">
+                Partner With Us
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu" aria-expanded="false">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="services-hero">
+
+    <div class="container services-hero-content">
+
+        <span class="section-label" style="color:#d5b65b;">
+            WHAT WE DO
+        </span>
+
+        <h1>
+            Our Agricultural <span>Services</span>
+        </h1>
+
+        <p>
+            Comprehensive agricultural solutions designed to
+            support sustainable farming, improve productivity,
+            strengthen food systems and create opportunities
+            across the agricultural value chain.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- BREADCRUMB -->
+
+<div class="breadcrumb">
+
+    <div class="container">
+
+        <a href="index.html">Home</a>
+        /
+        <span>Our Services</span>
+
+    </div>
+
+</div>
+
+
+<!-- INTRODUCTION -->
+
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="services-intro">
+
+            <span class="section-label">
+                OUR EXPERTISE
+            </span>
+
+            <h2>
+                Integrated Solutions for
+                <span>Agricultural Growth</span>
+            </h2>
+
+            <p>
+                At Right Choice Integrated Farm, we recognise
+                that successful agriculture requires more than
+                cultivation. It requires planning, knowledge,
+                quality inputs, appropriate management,
+                innovation and access to markets.
+
+                Our services are designed to support individuals,
+                agricultural entrepreneurs, communities,
+                organisations and farming businesses.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAIN SERVICES -->
+
+<section class="section-padding" style="background:var(--cream);">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">WHAT WE OFFER</span>
+
+            <h2>Our Core Agricultural Services</h2>
+
+            <p>
+                Explore our range of agricultural activities
+                and professional service areas.
+            </p>
+
+        </div>
+
+
+        <div class="service-page-grid">
+
+
+            <!-- 1 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85"
+                    alt="Crop production">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 01</span>
+
+                    <h3>Crop Production</h3>
+
+                    <p>
+                        Crop cultivation and agricultural
+                        production aimed at supporting food
+                        availability and commercial farming.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Food crop production</li>
+                        <li><i class="fas fa-check"></i> Commercial crop cultivation</li>
+                        <li><i class="fas fa-check"></i> Farm management</li>
+                        <li><i class="fas fa-check"></i> Crop production planning</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 2 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?auto=format&fit=crop&w=900&q=85"
+                    alt="Organic farming">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 02</span>
+
+                    <h3>Organic Farming</h3>
+
+                    <p>
+                        Promoting environmentally responsible
+                        farming methods and sustainable
+                        agricultural production.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Organic crop production</li>
+                        <li><i class="fas fa-check"></i> Organic soil management</li>
+                        <li><i class="fas fa-check"></i> Composting practices</li>
+                        <li><i class="fas fa-check"></i> Sustainable farming methods</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1599598425947-5202edd56bdb?auto=format&fit=crop&w=900&q=85"
+                    alt="Citrus cultivation">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 03</span>
+
+                    <h3>Citrus Budding & Tree Cropping</h3>
+
+                    <p>
+                        Supporting the establishment and
+                        development of productive tree crop
+                        plantations.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Citrus budding</li>
+                        <li><i class="fas fa-check"></i> Tree crop establishment</li>
+                        <li><i class="fas fa-check"></i> Orchard development</li>
+                        <li><i class="fas fa-check"></i> Seedling management</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 4 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=900&q=85"
+                    alt="Livestock production">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 04</span>
+
+                    <h3>Livestock Production</h3>
+
+                    <p>
+                        Livestock farming and animal production
+                        involving different farm animal species.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Cattle rearing</li>
+                        <li><i class="fas fa-check"></i> Sheep production</li>
+                        <li><i class="fas fa-check"></i> Goat production</li>
+                        <li><i class="fas fa-check"></i> Animal husbandry</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 5 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85"
+                    alt="Fishery">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 05</span>
+
+                    <h3>Fishery & Aquaculture</h3>
+
+                    <p>
+                        Fish production and aquaculture
+                        activities supporting sustainable
+                        fish farming.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Fish farming</li>
+                        <li><i class="fas fa-check"></i> Fish pond establishment</li>
+                        <li><i class="fas fa-check"></i> Aquaculture consultancy</li>
+                        <li><i class="fas fa-check"></i> Fish production management</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 6 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=900&q=85"
+                    alt="Beekeeping">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 06</span>
+
+                    <h3>Bee Rearing & Apiculture</h3>
+
+                    <p>
+                        Beekeeping and bee-related agricultural
+                        activities with opportunities for
+                        honey and other hive products.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Bee colony management</li>
+                        <li><i class="fas fa-check"></i> Beehive establishment</li>
+                        <li><i class="fas fa-check"></i> Honey production</li>
+                        <li><i class="fas fa-check"></i> Apiculture training</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 7 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=900&q=85"
+                    alt="Agricultural consultancy">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 07</span>
+
+                    <h3>Agricultural Consultancy</h3>
+
+                    <p>
+                        Advisory services for individuals
+                        and organisations interested in
+                        starting or improving agricultural
+                        enterprises.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Farm planning</li>
+                        <li><i class="fas fa-check"></i> Agricultural advisory</li>
+                        <li><i class="fas fa-check"></i> Farm management guidance</li>
+                        <li><i class="fas fa-check"></i> Agricultural project support</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 8 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=85"
+                    alt="Land preparation">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 08</span>
+
+                    <h3>Land Preparation & Farm Establishment</h3>
+
+                    <p>
+                        Supporting the preparation and
+                        establishment of agricultural
+                        projects and farming operations.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Land clearing</li>
+                        <li><i class="fas fa-check"></i> Land preparation</li>
+                        <li><i class="fas fa-check"></i> Farm layout planning</li>
+                        <li><i class="fas fa-check"></i> Farm establishment support</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 9 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=85"
+                    alt="Seedling production">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 09</span>
+
+                    <h3>Seedling Production</h3>
+
+                    <p>
+                        Supporting the availability and
+                        management of planting materials
+                        for agricultural production.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Seedling production</li>
+                        <li><i class="fas fa-check"></i> Nursery establishment</li>
+                        <li><i class="fas fa-check"></i> Seedling management</li>
+                        <li><i class="fas fa-check"></i> Tree crop seedlings</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 10 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=900&q=85"
+                    alt="Pest management">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 10</span>
+
+                    <h3>Pest & Disease Management</h3>
+
+                    <p>
+                        Supporting crop health through
+                        responsible pest monitoring,
+                        prevention and management practices.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Pest identification</li>
+                        <li><i class="fas fa-check"></i> Crop disease monitoring</li>
+                        <li><i class="fas fa-check"></i> Integrated pest management</li>
+                        <li><i class="fas fa-check"></i> Crop protection guidance</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 11 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=85"
+                    alt="Agricultural training">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 11</span>
+
+                    <h3>Agricultural Training</h3>
+
+                    <p>
+                        Knowledge-sharing and capacity-building
+                        opportunities for aspiring and
+                        existing agricultural entrepreneurs.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Practical farming training</li>
+                        <li><i class="fas fa-check"></i> Livestock training</li>
+                        <li><i class="fas fa-check"></i> Crop production training</li>
+                        <li><i class="fas fa-check"></i> Agribusiness education</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- 12 -->
+
+            <div class="service-page-card">
+
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=85"
+                    alt="Agricultural value chain">
+
+                <div class="service-page-content">
+
+                    <span class="service-number">SERVICE 12</span>
+
+                    <h3>Agricultural Value Chain Development</h3>
+
+                    <p>
+                        Supporting agricultural enterprises
+                        across production, processing,
+                        storage and market development.
+                    </p>
+
+                    <ul>
+                        <li><i class="fas fa-check"></i> Agricultural market linkage</li>
+                        <li><i class="fas fa-check"></i> Value addition support</li>
+                        <li><i class="fas fa-check"></i> Production planning</li>
+                        <li><i class="fas fa-check"></i> Agribusiness development</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SPECIAL SERVICES -->
+
+<section class="special-section section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">MORE THAN FARMING</span>
+
+            <h2>How We Support Agricultural Growth</h2>
+
+            <p>
+                We aim to connect agricultural knowledge,
+                resources, people and opportunities.
+            </p>
+
+        </div>
+
+
+        <div class="special-grid">
+
+            <div class="special-card">
+
+                <i class="fas fa-handshake"></i>
+
+                <h3>Farm Investment Facilitation</h3>
+
+                <p>
+                    We welcome discussions with individuals,
+                    diaspora communities and organisations
+                    interested in participating in agricultural
+                    projects through properly structured
+                    investment and partnership arrangements.
+                </p>
+
+            </div>
+
+
+            <div class="special-card">
+
+                <i class="fas fa-tractor"></i>
+
+                <h3>Farm Project Development</h3>
+
+                <p>
+                    We support agricultural project planning,
+                    establishment and development across
+                    different farming sectors.
+                </p>
+
+            </div>
+
+
+            <div class="special-card">
+
+                <i class="fas fa-people-group"></i>
+
+                <h3>Community Agricultural Development</h3>
+
+                <p>
+                    We recognise the importance of agriculture
+                    in rural development, employment creation
+                    and economic empowerment.
+                </p>
+
+            </div>
+
+
+            <div class="special-card">
+
+                <i class="fas fa-globe"></i>
+
+                <h3>Local & International Partnerships</h3>
+
+                <p>
+                    We seek meaningful partnerships with
+                    agricultural entrepreneurs, organisations
+                    and individuals in Nigeria and abroad.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW WE WORK -->
+
+<section class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">OUR APPROACH</span>
+
+            <h2>How We Work</h2>
+
+            <p>
+                Our approach focuses on understanding
+                agricultural needs and identifying suitable
+                solutions.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div class="process-card">
+
+                <div class="process-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+
+                <h3>01. Consultation</h3>
+
+                <p>
+                    Understanding the client's agricultural
+                    needs and objectives.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-icon">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+
+                <h3>02. Planning</h3>
+
+                <p>
+                    Identifying suitable agricultural
+                    approaches and project requirements.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+
+                <h3>03. Implementation</h3>
+
+                <p>
+                    Supporting the execution of agreed
+                    agricultural activities.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <h3>04. Development</h3>
+
+                <p>
+                    Reviewing progress and identifying
+                    opportunities for improvement.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="services-cta">
+
+    <div class="container services-cta-content">
+
+        <span class="section-label" style="color:var(--gold);">
+            LET'S WORK TOGETHER
+        </span>
+
+        <h2>
+            Have an Agricultural Project in Mind?
+        </h2>
+
+        <p>
+            Whether you are interested in farming,
+            agricultural consultancy, project development
+            or partnership opportunities, RCIF welcomes
+            the opportunity to discuss your goals.
+        </p>
+
+        <a href="contact.html" class="btn btn-light">
+            Discuss Your Project
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-about">
+
+            <img src="assets/logos/rcif-logo.webp" alt="RCIF Logo">
+
+            <h3>RIGHT CHOICE INTEGRATED FARM</h3>
+
+            <p>
+                Growing Agriculture, Transforming Lives.
+                Committed to sustainable agriculture,
+                food security and rural development.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Our Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="investment.html">Invest With Us</a>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h3>Our Businesses</h3>
+
+            <div class="footer-links">
+
+                <a href="divisions.html">ARC Food & Beverages</a>
+                <a href="services.html">Agricultural Services</a>
+                <a href="projects.html">Our Projects</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                Email address coming soon
+            </p>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                Phone number coming soon
+            </p>
+
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                Nigeria
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; <span id="year"></span>
+            Right Choice Integrated Farm.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

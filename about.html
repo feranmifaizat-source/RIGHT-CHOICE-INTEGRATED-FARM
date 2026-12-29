@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Right Choice Integrated Farm</title>
+
+    <meta name="description" content="Discover Right Choice Integrated Farm, our mission, vision, values and commitment to sustainable agriculture, food security and agribusiness development.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        /* ABOUT HERO */
+
+        .about-hero {
+
+            min-height: 420px;
+
+            background:
+
+            linear-gradient(
+                rgba(5,35,18,0.85),
+                rgba(5,35,18,0.75)
+            ),
+
+            url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85');
+
+            background-size: cover;
+
+            background-position: center;
+
+            display: flex;
+
+            align-items: center;
+
+            text-align: center;
+
+            color: white;
+
+        }
+
+
+        .about-hero-content {
+
+            max-width: 850px;
+
+            margin: auto;
+
+        }
+
+
+        .about-hero h1 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: clamp(40px, 6vw, 65px);
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .about-hero h1 span {
+
+            color: #d5b65b;
+
+        }
+
+
+        .about-hero p {
+
+            font-size: 15px;
+
+            color: rgba(255,255,255,0.85);
+
+            max-width: 650px;
+
+            margin: auto;
+
+        }
+
+
+        /* BREADCRUMB */
+
+        .breadcrumb {
+
+            padding: 18px 0;
+
+            background: var(--cream);
+
+            font-size: 12px;
+
+        }
+
+
+        .breadcrumb a {
+
+            color: var(--primary);
+
+            font-weight: 700;
+
+        }
+
+
+        .breadcrumb span {
+
+            color: var(--text);
+
+        }
+
+
+        /* COMPANY INTRODUCTION */
+
+        .about-intro-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 65px;
+
+            align-items: center;
+
+        }
+
+
+        .about-intro-image img {
+
+            width: 100%;
+
+            height: 480px;
+
+            object-fit: cover;
+
+            border-radius: 8px;
+
+        }
+
+
+        .about-intro-content h2 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: 40px;
+
+            line-height: 1.3;
+
+            margin-bottom: 22px;
+
+        }
+
+
+        .about-intro-content h2 span {
+
+            color: var(--primary);
+
+        }
+
+
+        .about-intro-content p {
+
+            color: var(--text);
+
+            font-size: 14px;
+
+            margin-bottom: 17px;
+
+        }
+
+
+        /* COMPANY HIGHLIGHT */
+
+        .about-highlight {
+
+            background: var(--primary-dark);
+
+            padding: 65px 0;
+
+            color: white;
+
+        }
+
+
+        .highlight-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 35px;
+
+        }
+
+
+        .highlight-item {
+
+            text-align: center;
+
+            padding: 15px;
+
+        }
+
+
+        .highlight-item i {
+
+            font-size: 35px;
+
+            color: var(--gold);
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .highlight-item h3 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: 21px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .highlight-item p {
+
+            font-size: 13px;
+
+            color: rgba(255,255,255,0.75);
+
+        }
+
+
+        /* MISSION AND VISION */
+
+        .mission-vision {
+
+            background: var(--cream);
+
+        }
+
+
+        .mv-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 30px;
+
+        }
+
+
+        .mv-card {
+
+            background: white;
+
+            padding: 45px 35px;
+
+            border-radius: 7px;
+
+            border-bottom: 4px solid var(--primary);
+
+            box-shadow: var(--shadow);
+
+            transition: var(--transition);
+
+        }
+
+
+        .mv-card:hover {
+
+            transform: translateY(-7px);
+
+        }
+
+
+        .mv-card.vision {
+
+            border-bottom-color: var(--burgundy);
+
+        }
+
+
+        .mv-icon {
+
+            width: 65px;
+
+            height: 65px;
+
+            background: var(--primary-light);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 50%;
+
+            color: var(--primary);
+
+            font-size: 25px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .vision .mv-icon {
+
+            background: #f8e9eb;
+
+            color: var(--burgundy);
+
+        }
+
+
+        .mv-card h3 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: 27px;
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .mv-card p {
+
+            font-size: 14px;
+
+            color: var(--text);
+
+        }
+
+
+        /* CORE VALUES */
+
+        .values-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 22px;
+
+        }
+
+
+        .value-card {
+
+            padding: 30px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 7px;
+
+            transition: var(--transition);
+
+        }
+
+
+        .value-card:hover {
+
+            background: var(--primary);
+
+            color: white;
+
+            transform: translateY(-6px);
+
+        }
+
+
+        .value-card i {
+
+            font-size: 28px;
+
+            color: var(--primary);
+
+            margin-bottom: 18px;
+
+        }
+
+
+        .value-card:hover i {
+
+            color: var(--gold);
+
+        }
+
+
+        .value-card h3 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: 19px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .value-card p {
+
+            color: var(--text);
+
+            font-size: 13px;
+
+        }
+
+
+        .value-card:hover p {
+
+            color: rgba(255,255,255,0.8);
+
+        }
+
+
+        /* AGRICULTURAL FOCUS */
+
+        .focus-section {
+
+            background: var(--cream);
+
+        }
+
+
+        .focus-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 22px;
+
+        }
+
+
+        .focus-card {
+
+            background: white;
+
+            border-radius: 7px;
+
+            overflow: hidden;
+
+            box-shadow: var(--shadow);
+
+        }
+
+
+        .focus-card img {
+
+            width: 100%;
+
+            height: 220px;
+
+            object-fit: cover;
+
+        }
+
+
+        .focus-card-content {
+
+            padding: 25px;
+
+        }
+
+
+        .focus-card-content h3 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: 20px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        .focus-card-content p {
+
+            color: var(--text);
+
+            font-size: 13px;
+
+        }
+
+
+        /* PARTNERSHIP SECTION */
+
+        .partnership-section {
+
+            background: var(--primary);
+
+            padding: 85px 0;
+
+            color: white;
+
+            text-align: center;
+
+        }
+
+
+        .partnership-content {
+
+            max-width: 800px;
+
+            margin: auto;
+
+        }
+
+
+        .partnership-content h2 {
+
+            font-family: 'Playfair Display', serif;
+
+            font-size: 42px;
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .partnership-content p {
+
+            color: rgba(255,255,255,0.85);
+
+            font-size: 14px;
+
+            margin-bottom: 30px;
+
+        }
+
+
+        /* RESPONSIVENESS */
+
+        @media (max-width: 900px) {
+
+
+            .about-intro-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 35px;
+
+            }
+
+
+            .about-intro-image img {
+
+                height: 380px;
+
+            }
+
+
+            .values-grid,
+
+            .focus-grid {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+
+        }
+
+
+        @media (max-width: 600px) {
+
+
+            .about-hero {
+
+                min-height: 350px;
+
+            }
+
+
+            .about-hero p {
+
+                font-size: 13px;
+
+            }
+
+
+            .about-intro-content h2 {
+
+                font-size: 32px;
+
+            }
+
+
+            .highlight-grid,
+
+            .mv-grid,
+
+            .values-grid,
+
+            .focus-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .highlight-grid {
+
+                gap: 20px;
+
+            }
+
+
+            .mv-card {
+
+                padding: 30px 25px;
+
+            }
+
+
+            .partnership-content h2 {
+
+                font-size: 32px;
+
+            }
+
+
+            .about-intro-image img {
+
+                height: 300px;
+
+            }
+
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ANNOUNCEMENT BAR -->
+
+<div class="announcement-bar">
+
+    <p>
+
+        Growing Agriculture, Transforming Lives.
+
+        <span>Welcome to Right Choice Integrated Farm.</span>
+
+    </p>
+
+</div>
+
+
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="container navbar">
+
+
+        <a href="index.html" class="logo">
+
+            <img src="assets/logos/rcif-logo.webp" alt="RCIF Logo">
+
+            <div class="logo-text">
+
+                <h2>RIGHT CHOICE</h2>
+
+                <span>INTEGRATED FARM</span>
+
+            </div>
+
+        </a>
+
+
+
+        <nav class="nav-menu" id="nav-menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html" class="active">About Us</a>
+
+            <a href="services.html">Our Services</a>
+
+            <a href="projects.html">Projects</a>
+
+            <a href="investment.html">Invest With Us</a>
+
+            <a href="divisions.html">Our Businesses</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+
+
+        <div class="nav-actions">
+
+            <a href="investment.html" class="nav-btn">
+
+                Partner With Us
+
+            </a>
+
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</header>
+
+
+
+<!-- ABOUT HERO -->
+
+<section class="about-hero">
+
+    <div class="container about-hero-content">
+
+        <span class="section-label" style="color:#d5b65b;">
+
+            WHO WE ARE
+
+        </span>
+
+
+        <h1>
+
+            About <span>Right Choice</span> Integrated Farm
+
+        </h1>
+
+
+        <p>
+
+            Growing Agriculture, Transforming Lives.
+
+            Building sustainable agricultural opportunities
+            through innovation, production, partnership
+            and responsible agribusiness development.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- BREADCRUMB -->
+
+<div class="breadcrumb">
+
+    <div class="container">
+
+        <a href="index.html">Home</a>
+
+        <span> / About Us</span>
+
+    </div>
+
+</div>
+
+
+
+<!-- WHO WE ARE -->
+
+<section class="section-padding">
+
+    <div class="container about-intro-grid">
+
+
+        <div class="about-intro-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1523742815156-2f8e2e7f9c7d?auto=format&fit=crop&w=1000&q=85"
+                alt="Agricultural farming and cultivation">
+
+        </div>
+
+
+
+        <div class="about-intro-content">
+
+            <span class="section-label">
+
+                ABOUT OUR COMPANY
+
+            </span>
+
+
+            <h2>
+
+                Building a Sustainable Future Through
+
+                <span>Agriculture.</span>
+
+            </h2>
+
+
+            <p>
+
+                Right Choice Integrated Farm (RCIF) is an
+                integrated agricultural enterprise committed
+                to promoting sustainable agriculture,
+                food security, agribusiness development
+                and economic empowerment.
+
+            </p>
+
+
+            <p>
+
+                We operate across diverse areas of agriculture,
+                including crop production, organic farming,
+                tree crop cultivation, livestock rearing,
+                fishery, bee rearing and agricultural consultancy.
+
+            </p>
+
+
+            <p>
+
+                Our approach recognises agriculture as an
+                important driver of economic development,
+                employment creation, rural transformation
+                and improved access to food.
+
+            </p>
+
+
+            <p>
+
+                Through our agricultural activities,
+                partnerships and investment opportunities,
+                we seek to connect people, resources,
+                knowledge and opportunities to advance
+                agricultural development.
+
+            </p>
+
+
+            <a href="services.html" class="text-link">
+
+                Explore Our Agricultural Services
+
+                <i class="fas fa-arrow-right"></i>
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- COMPANY HIGHLIGHTS -->
+
+<section class="about-highlight">
+
+    <div class="container highlight-grid">
+
+
+        <div class="highlight-item">
+
+            <i class="fas fa-seedling"></i>
+
+            <h3>Sustainable Farming</h3>
+
+            <p>
+
+                Promoting responsible agricultural
+                production and resource management.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="highlight-item">
+
+            <i class="fas fa-handshake"></i>
+
+            <h3>Agricultural Partnerships</h3>
+
+            <p>
+
+                Connecting individuals, organisations
+                and agricultural development opportunities.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="highlight-item">
+
+            <i class="fas fa-globe-africa"></i>
+
+            <h3>Food Security</h3>
+
+            <p>
+
+                Supporting agricultural development
+                and improved food availability.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- MISSION AND VISION -->
+
+<section class="mission-vision section-padding">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="section-label">
+
+                OUR PURPOSE
+
+            </span>
+
+
+            <h2>Our Mission & Vision</h2>
+
+
+            <p>
+
+                Our mission and vision guide our activities,
+                partnerships and commitment to agricultural
+                development.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="mv-grid">
+
+
+            <div class="mv-card">
+
+                <div class="mv-icon">
+
+                    <i class="fas fa-bullseye"></i>
+
+                </div>
+
+
+                <h3>Our Mission</h3>
+
+
+                <p>
+
+                    To promote sustainable and productive
+                    agricultural practices through integrated
+                    farming, innovation, agricultural knowledge
+                    and strategic partnerships, while
+                    contributing to food security,
+                    economic empowerment and rural development.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="mv-card vision">
+
+                <div class="mv-icon">
+
+                    <i class="fas fa-eye"></i>
+
+                </div>
+
+
+                <h3>Our Vision</h3>
+
+
+                <p>
+
+                    To become a recognised and trusted
+                    integrated agricultural enterprise
+                    contributing to a sustainable food
+                    system, agricultural innovation,
+                    investment opportunities and
+                    economic transformation.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- CORE VALUES -->
+
+<section class="section-padding">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="section-label">
+
+                WHAT GUIDES US
+
+            </span>
+
+
+            <h2>Our Core Values</h2>
+
+
+            <p>
+
+                The principles that shape our decisions,
+                relationships and agricultural operations.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="values-grid">
+
+
+            <div class="value-card">
+
+                <i class="fas fa-shield-halved"></i>
+
+                <h3>Integrity</h3>
+
+                <p>
+
+                    We value honesty, transparency,
+                    accountability and ethical conduct
+                    in our operations and relationships.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="value-card">
+
+                <i class="fas fa-leaf"></i>
+
+                <h3>Sustainability</h3>
+
+                <p>
+
+                    We support responsible farming
+                    practices that protect resources
+                    and promote long-term agricultural development.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="value-card">
+
+                <i class="fas fa-lightbulb"></i>
+
+                <h3>Innovation</h3>
+
+                <p>
+
+                    We embrace ideas, knowledge
+                    and improved approaches that
+                    strengthen agricultural productivity.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="value-card">
+
+                <i class="fas fa-people-group"></i>
+
+                <h3>Community Development</h3>
+
+                <p>
+
+                    We believe agriculture should
+                    create opportunities and contribute
+                    to stronger communities.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="value-card">
+
+                <i class="fas fa-award"></i>
+
+                <h3>Quality</h3>
+
+                <p>
+
+                    We strive for quality in our
+                    agricultural activities, products,
+                    services and customer relationships.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="value-card">
+
+                <i class="fas fa-handshake"></i>
+
+                <h3>Partnership</h3>
+
+                <p>
+
+                    We recognise collaboration as
+                    an important foundation for
+                    agricultural growth and development.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- OUR AGRICULTURAL FOCUS -->
+
+<section class="focus-section section-padding">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="section-label">
+
+                OUR AREAS OF OPERATION
+
+            </span>
+
+
+            <h2>Where We Make an Impact</h2>
+
+
+            <p>
+
+                Our integrated agricultural approach
+                covers different sectors of the agricultural
+                value chain.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="focus-grid">
+
+
+            <div class="focus-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=85"
+                    alt="Crop production">
+
+                <div class="focus-card-content">
+
+                    <h3>Crop Production</h3>
+
+                    <p>
+
+                        Crop cultivation, organic farming,
+                        citrus production, tree crops,
+                        budding and plantation development.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="focus-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=800&q=85"
+                    alt="Livestock farming">
+
+                <div class="focus-card-content">
+
+                    <h3>Livestock Production</h3>
+
+                    <p>
+
+                        Cattle, sheep and goat rearing,
+                        animal husbandry and livestock
+                        production development.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="focus-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=85"
+                    alt="Fishery and aquaculture">
+
+                <div class="focus-card-content">
+
+                    <h3>Fishery & Aquaculture</h3>
+
+                    <p>
+
+                        Fish farming, aquaculture
+                        development and fish production.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="focus-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=800&q=85"
+                    alt="Honey production">
+
+                <div class="focus-card-content">
+
+                    <h3>Bee Rearing</h3>
+
+                    <p>
+
+                        Beekeeping, bee colony management,
+                        honey production and apiculture.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="focus-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=85"
+                    alt="Agricultural consultancy">
+
+                <div class="focus-card-content">
+
+                    <h3>Agricultural Consultancy</h3>
+
+                    <p>
+
+                        Farm establishment, land preparation,
+                        seedlings, farm management and
+                        agricultural advisory services.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="focus-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=85"
+                    alt="Food products">
+
+                <div class="focus-card-content">
+
+                    <h3>Food Development</h3>
+
+                    <p>
+
+                        Supporting food production,
+                        processing and market access
+                        through our ARC Food & Beverages subsidiary.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- INVESTMENT AND PARTNERSHIP -->
+
+<section class="partnership-section">
+
+    <div class="container partnership-content">
+
+
+        <span class="section-label" style="color:#d5b65b;">
+
+            GROW WITH RCIF
+
+        </span>
+
+
+        <h2>
+
+            Agriculture Creates Opportunities.
+
+            <br>
+
+            Let's Grow Together.
+
+        </h2>
+
+
+        <p>
+
+            We welcome conversations with individuals,
+            Nigerians in the diaspora, agricultural investors,
+            institutions and organisations interested in
+            contributing to agricultural development.
+
+            Explore opportunities to partner with
+            Right Choice Integrated Farm.
+
+        </p>
+
+
+        <a href="investment.html" class="btn btn-light">
+
+            Explore Investment Opportunities
+
+            <i class="fas fa-arrow-right"></i>
+
+        </a>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-about">
+
+            <img src="assets/logos/rcif-logo.webp" alt="RCIF Logo">
+
+            <h3>RIGHT CHOICE INTEGRATED FARM</h3>
+
+            <p>
+
+                Growing Agriculture, Transforming Lives.
+
+                Committed to sustainable agriculture,
+                food security and rural development.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="services.html">Our Services</a>
+
+            <a href="projects.html">Our Projects</a>
+
+            <a href="investment.html">Invest With Us</a>
+
+        </div>
+
+
+
+        <div class="footer-links">
+
+            <h3>Our Businesses</h3>
+
+            <a href="divisions.html">ARC Food & Beverages</a>
+
+            <a href="services.html">Agricultural Services</a>
+
+            <a href="projects.html">Our Projects</a>
+
+        </div>
+
+
+
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p><i class="fas fa-envelope"></i> Email address coming soon</p>
+
+            <p><i class="fas fa-phone"></i> Phone number coming soon</p>
+
+            <p><i class="fas fa-map-marker-alt"></i> Nigeria</p>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+        <p>
+
+            &copy; <span id="year"></span>
+
+            Right Choice Integrated Farm.
+
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="js/main.js"></script>
+
+
+</body>
+
+</html>
